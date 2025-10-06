@@ -1,0 +1,90 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="FDF39045-E478-C2CE-4747-855C16CEC264" name="JEFE">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>3792323B-C0BB-81A7-8204-402B0B6A4FC7</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_empleado" id="03A0B614-99B2-6020-C637-D83857E45801">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>3526DD00-3DD9-38A0-235E-25ADC42E72E6</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="8B7D1566-7720-DD93-3034-E762B0CF171E" referredColumn="65335678-35EC-C68C-BF33-5EE8C59080FF"/>
+</associations>
+</Column>
+<Column name="area_responsable" id="DED4830C-EE03-E05D-BE83-B16F6D712C77">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>C2488043-6B0E-A49E-7D08-0D8178F6A44A</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="max_personal_a_cargo" id="2D14DA44-2EFA-1AFC-57BE-4E03ED7F8CEA">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>455E269C-2103-A782-E4FA-2049F60079C9</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<constraintName>CK_CANT_PERSONAS_A_CARGO</constraintName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<checkConstraint>
+<implementationDef dbType="Generic Constraint" definition="max_personal_a_cargo &gt;=5 AND max_personal_a_cargo &lt;= 40"/>
+</checkConstraint>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="1D8D819C-FDC1-BDEB-142F-5E8E8B4C38A8" name="PK_JEFE">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>10AD1C3C-738D-8A33-09D5-0C1F29ACE044</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="03A0B614-99B2-6020-C637-D83857E45801"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="BB27EFF5-2F33-6BDE-0DF4-5AB50D29B16A" name="UK_JEFE_AREA_RESPONSABLE">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 13:30:09 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DED4830C-EE03-E05D-BE83-B16F6D712C77"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="F29FB85B-DCD4-CCB6-DA06-3015C90FE5E6" name="FK_JEFE_EMPLEADO">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 18:49:14 UTC</createdTime>
+<generatorID>6D3D5CE1-2D42-EE38-9AF6-F5A396B8D707</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="03A0B614-99B2-6020-C637-D83857E45801"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

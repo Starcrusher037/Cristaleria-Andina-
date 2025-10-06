@@ -1,0 +1,18 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="683CB909-DEE1-A177-85EE-BFFC95BBB54F" containerWithKeyObject="9015B843-3161-76A6-9504-954E7037728B" localFKIndex="A4CB4F14-A7E3-85FF-AA30-230228F627A0" name="FK_MANTENEDOR_EMPLEADO">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 18:49:14 UTC</createdTime>
+<generatorID>26F38C00-5062-2BBA-2811-7CC4A9D76FD9</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<referredTableLongName>EMPLEADO</referredTableLongName>
+<arc>1D47D534-83B6-D065-76F8-9D9DA16C7125</arc>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>665D052F-238B-7CE1-12AC-A68B0D17AED7</referredTableID>
+<keyObject>D4185A00-F9DA-2A2E-9C4C-523B5E73DE42</keyObject>
+<referredKeyID>D4185A00-F9DA-2A2E-9C4C-523B5E73DE42</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_empleado</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

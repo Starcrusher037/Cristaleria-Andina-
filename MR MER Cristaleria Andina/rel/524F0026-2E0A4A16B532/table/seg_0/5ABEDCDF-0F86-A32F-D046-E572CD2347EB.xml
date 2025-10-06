@@ -1,0 +1,81 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="5ABEDCDF-0F86-A32F-D046-E572CD2347EB" name="CERTIFICACION_EMPLEADO">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:40:47 UTC</createdTime>
+<generatorID>CACEE51C-D290-BD41-197F-6DC53B01AA2A</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="EMPLEADO_id_empleado" id="AA889838-BB72-261A-F863-0E0D12DE5947">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:40:47 UTC</createdTime>
+<generatorID>D05211D9-D96A-5ABE-4D46-242D5A11B911</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="BE1F46BF-FC10-3B9B-E78A-15CD257D7DD0" referredColumn="65335678-35EC-C68C-BF33-5EE8C59080FF"/>
+</associations>
+</Column>
+<Column name="CERTIFICACION_id_certificado" id="11730EFB-51AB-C4D6-25F6-F3C67776FA2D">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:40:47 UTC</createdTime>
+<generatorID>9C5BA11F-E2A6-FD57-D724-1C1480AD23AC</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="F5DE5874-795D-B55D-B944-F207589C5DAD" referredColumn="ABA26F9C-0D84-6638-5FC1-98EF4F7AA273"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="A240668F-C624-B827-CD81-FBDFE97D332F" name="PK_CERTIFICACION_EMPLEADO">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:40:47 UTC</createdTime>
+<generatorID>A2B10FA4-E2BF-4707-C296-727A8C5073B5</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="11730EFB-51AB-C4D6-25F6-F3C67776FA2D"/>
+<colUsage columnID="AA889838-BB72-261A-F863-0E0D12DE5947"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="FF596923-F754-D2DD-374A-E465B1DCDAEC" name="FK_CERT_EMPLEADO_CERT">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:40:47 UTC</createdTime>
+<generatorID>C2E70F77-C4B7-AEB7-69D5-4CAA3C7DCF90</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="11730EFB-51AB-C4D6-25F6-F3C67776FA2D"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="42273324-CBB7-5709-A533-A94EFA61761B" name="FK_CERT_EMPLEADO_EMPLEADO">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:40:47 UTC</createdTime>
+<generatorID>DD1AFB74-13B6-CF99-765C-B5467FF45849</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="AA889838-BB72-261A-F863-0E0D12DE5947"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

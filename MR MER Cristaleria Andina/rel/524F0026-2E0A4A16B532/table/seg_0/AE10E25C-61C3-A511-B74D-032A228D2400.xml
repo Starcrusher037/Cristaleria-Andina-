@@ -1,0 +1,60 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="AE10E25C-61C3-A511-B74D-032A228D2400" name="TIPO_MAQUINA">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 18:49:14 UTC</createdTime>
+<generatorID>F7B9FFC6-B3C8-C9F3-E7A3-80A02C490F91</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_tipo_maquina" id="BD382871-EB28-3D98-528E-8EA64594CE12">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 18:49:14 UTC</createdTime>
+<generatorID>01D56572-C1C8-3705-BD1F-1FE9C6959020</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_tipo_maquina" id="DD658192-547F-1736-F73B-3724BB0063DE">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 18:49:14 UTC</createdTime>
+<generatorID>397B3D32-1CFA-41AF-9FED-CDEA5CF12043</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="0128BB7A-E6D1-0750-3421-F0CFAB88B2E5" name="PK_TIPO_MAQUINA">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 18:49:14 UTC</createdTime>
+<generatorID>E01CE724-EEEF-CD19-C794-82AE3B958A92</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="BD382871-EB28-3D98-528E-8EA64594CE12"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="D4F1AE4B-6BEB-DCA5-51F4-4C80772BFDCD" name="UK_TIPO_MAQUINA_NOMBRE_TIPO">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 20:00:41 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DD658192-547F-1736-F73B-3724BB0063DE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

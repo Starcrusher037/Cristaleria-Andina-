@@ -1,0 +1,59 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="3022D4E5-E7CD-7AAC-94D8-5606BEF0714B" name="MANTENEDOR">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 22:20:12 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<hierarchicalParent>841B694F-7E37-7698-625E-C441E2F7C563</hierarchicalParent>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="especialidad" id="31E49240-B78B-481B-1E58-A2D8DB338854">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 23:01:21 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nivel_certificacion" id="CC18A2C0-642C-4B00-2D77-78B5C9B5959D">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 23:01:44 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>3</dataTypePrecision>
+<ownDataTypeParameters>,3,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="tiempo_respuesta" id="963BB529-A6C8-B396-529B-6FE93A5B2AF6">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 23:02:39 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+</Entity>

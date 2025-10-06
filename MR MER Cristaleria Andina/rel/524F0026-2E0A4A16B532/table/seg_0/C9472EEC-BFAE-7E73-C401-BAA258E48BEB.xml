@@ -1,0 +1,116 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="C9472EEC-BFAE-7E73-C401-BAA258E48BEB" name="PLANTA">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>D884F552-4D91-E923-4A1C-208DD1DF5DA7</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_planta" id="DF96E62A-69DD-A41B-05AF-F52F55F26F06">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>14AAD7C6-A94F-9698-CEF2-F95EDBE33792</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_planta" id="106A5517-D0B7-9BB5-784B-7E14885511D4">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>F2B82A28-A086-E5A7-EAD7-5185829EB6D5</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="direccion" id="60FD0BF4-5F60-3C51-24F4-B1C6B2CA5073">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>366C5E9B-C396-4B0E-E64D-0B5F91DC9997</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="COMUNA_id_comuna" id="D27AAADE-164A-7486-1E28-BF53C5AD6CD1">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>51E02FDC-2EA0-568E-AE42-8560E6F06392</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A52598B9-59C7-D3FB-EDB4-B7DDA3DF5562" referredColumn="9A98DAF7-3FB9-AFEF-5D46-A7995DBE68EA"/>
+</associations>
+</Column>
+<Column name="COMUNA_REGION_id_region" id="A22CD9B5-302F-E0D3-7A9B-DA95F7FEC6AE">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>083B813A-D5CA-72A3-6621-3B9546D27A17</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,,</ownDataTypeParameters>
+<previousColumn>false</previousColumn>
+<autoIncrementCycle>false</autoIncrementCycle>
+<associations>
+<colAssociation fkAssociation="A52598B9-59C7-D3FB-EDB4-B7DDA3DF5562" referredColumn="03F36EBF-0B56-88EC-193B-B7B562982070"/>
+</associations>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="39E91FA9-490F-7A74-8B9D-D0288B63734F" name="PK_PLANTA">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>939DF40A-ECB0-D13A-9B47-4070A9F4A231</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DF96E62A-69DD-A41B-05AF-F52F55F26F06"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="AEF09E04-30E4-EBCD-7303-35EC35936BEE" name="UK_PLANTA_DIRECCION">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 13:01:49 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="60FD0BF4-5F60-3C51-24F4-B1C6B2CA5073"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="29629068-5363-83AA-F219-78EB3627A507" name="FK_PLANTA_COMUNA">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>2C4B9517-0F6D-DA74-2A0E-CC48D3ECB153</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<indexState>Foreign Key</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="D27AAADE-164A-7486-1E28-BF53C5AD6CD1"/>
+<colUsage columnID="A22CD9B5-302F-E0D3-7A9B-DA95F7FEC6AE"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

@@ -1,0 +1,103 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="D884F552-4D91-E923-4A1C-208DD1DF5DA7" name="PLANTA">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 22:17:21 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_planta" id="14AAD7C6-A94F-9698-CEF2-F95EDBE33792">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 22:23:11 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_planta" id="F2B82A28-A086-E5A7-EAD7-5185829EB6D5">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 22:23:54 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="direccion" id="366C5E9B-C396-4B0E-E64D-0B5F91DC9997">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 22:24:31 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>50</dataTypeSize>
+<ownDataTypeParameters>50,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_comuna" id="51E02FDC-2EA0-568E-AE42-8560E6F06392">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:31:04 UTC</createdTime>
+<generatorID>2C4B9517-0F6D-DA74-2A0E-CC48D3ECB153</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<referedAttribute>B5D07C09-4B79-6A96-1FA0-01F25D3FF74B</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_region" id="083B813A-D5CA-72A3-6621-3B9546D27A17">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:31:04 UTC</createdTime>
+<generatorID>2C4B9517-0F6D-DA74-2A0E-CC48D3ECB153</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<referedAttribute>965C1EC6-9213-8FCB-1826-50C566FD250A</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="939DF40A-ECB0-D13A-9B47-4070A9F4A231" name="PLANTA PK">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 22:23:52 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>14AAD7C6-A94F-9698-CEF2-F95EDBE33792</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

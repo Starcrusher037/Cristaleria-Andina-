@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="EF5CEA16-6B2F-E7FD-94DA-EA93924B1734" containerWithKeyObject="81C0A7EF-4A32-14D8-C175-4D71CDBDBE3C" localFKIndex="76825FA1-7DA1-7D95-8F83-379EB9537AAE" name="FK_PLANIFICACION_TURNO_JORNADA">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>073C1D34-6C1A-B800-AC93-6D92D289C27F</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<referredTableLongName>JORNADA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>20D41EEA-291E-A128-C345-B4E7530ABF17</referredTableID>
+<keyObject>F02D91C0-7BE4-0184-CD6E-F8D5AD6ED4C8</keyObject>
+<referredKeyID>F02D91C0-7BE4-0184-CD6E-F8D5AD6ED4C8</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_jornada</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

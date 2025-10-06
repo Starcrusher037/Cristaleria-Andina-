@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<InheritanceRelation class="oracle.dbtools.crest.model.design.logical.InheritanceRelation" name="Hierarchy_5" directorySegmentName="seg_0" id="CCB450CB-88D2-F96A-56F5-1F8DA9E1D6AC">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 18:24:09 UTC</createdTime>
+<ownerDesignName>MER CRISTALERIA</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<arc>2BE920AF-C747-CA27-3614-AB10BBEE2CF3</arc>
+<identifying>false</identifying>
+<nameOnSource>Super Type</nameOnSource>
+<nameOnTarget>Sub Type</nameOnTarget>
+<optionalSource>true</optionalSource>
+<optionalTarget>true</optionalTarget>
+<sourceEntity>841B694F-7E37-7698-625E-C441E2F7C563</sourceEntity>
+<targetEntity>27ADF18F-F929-B3A8-7C8F-90A8227381CD</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</InheritanceRelation>

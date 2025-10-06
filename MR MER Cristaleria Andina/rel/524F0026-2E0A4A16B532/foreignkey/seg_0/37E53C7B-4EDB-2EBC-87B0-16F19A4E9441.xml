@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="37E53C7B-4EDB-2EBC-87B0-16F19A4E9441" containerWithKeyObject="DB913561-56E4-D230-210A-8546AB62B5CA" localFKIndex="761A70EB-C961-2493-4F10-06B726FEDAF3" name="FK_MAQUINARIA_TIPO_MAQUINA">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 18:49:14 UTC</createdTime>
+<generatorID>1CE1705B-F677-88EC-A96D-52400DBB1EC4</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<referredTableLongName>TIPO_MAQUINA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>AE10E25C-61C3-A511-B74D-032A228D2400</referredTableID>
+<keyObject>0128BB7A-E6D1-0750-3421-F0CFAB88B2E5</keyObject>
+<referredKeyID>0128BB7A-E6D1-0750-3421-F0CFAB88B2E5</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_tipo_maquina</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

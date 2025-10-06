@@ -1,0 +1,61 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Table class="oracle.dbtools.crest.model.design.relational.Table" directorySegmentName="seg_0" id="928D02D8-D23D-A11E-2FA3-E581414894AC" name="CERTIFICACION">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:40:47 UTC</createdTime>
+<generatorID>D00F1DBD-17ED-EB97-F2A8-91DD0A407CD6</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<allowColumnReorder>false</allowColumnReorder>
+<existDependencyGenerateInDDl>true</existDependencyGenerateInDDl>
+<parsed>true</parsed>
+<columns itemClass="oracle.dbtools.crest.model.design.relational.Column">
+<Column name="id_certificado" id="ABA26F9C-0D84-6638-5FC1-98EF4F7AA273">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:40:47 UTC</createdTime>
+<generatorID>A3B8F550-C68A-E6F2-1286-9B0EFD8149F3</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+<Column name="nombre_certificado" id="DC502B1A-773B-6011-D3A0-BA054B1F1241">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:40:47 UTC</createdTime>
+<generatorID>F7C05212-EF28-A207-EF4A-EBB6440D2545</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<nullsAllowed>true</nullsAllowed>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>40</dataTypeSize>
+<ownDataTypeParameters>40,,</ownDataTypeParameters>
+<autoIncrementCycle>false</autoIncrementCycle>
+</Column>
+</columns>
+<indexes itemClass="oracle.dbtools.crest.model.design.relational.Index">
+<ind_PK_UK id="50EC8306-DE1D-E485-159D-CD82FF7C442E" name="PK_CERTIFICACION">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:40:47 UTC</createdTime>
+<generatorID>A0D0A2E2-F385-0F54-5728-97585D9AF64C</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<pk>true</pk>
+<indexState>Primary Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="ABA26F9C-0D84-6638-5FC1-98EF4F7AA273"/>
+</indexColumnUsage>
+</ind_PK_UK>
+<ind_PK_UK id="8A33DC7C-2FDE-FA49-A50D-B8D5A6464534" name="UK_CERTIFICACION_ID_CERTIFICADO">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 14:25:19 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<indexState>Unique Constraint</indexState>
+<isSurrogateKey>false</isSurrogateKey>
+<indexColumnUsage>
+<colUsage columnID="DC502B1A-773B-6011-D3A0-BA054B1F1241"/>
+</indexColumnUsage>
+</ind_PK_UK>
+</indexes>
+</Table>

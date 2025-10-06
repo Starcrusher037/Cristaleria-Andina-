@@ -1,0 +1,64 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="CACEE51C-D290-BD41-197F-6DC53B01AA2A" name="CERTIFICACION_EMPLEADO">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:21:43 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_empleado" id="D05211D9-D96A-5ABE-4D46-242D5A11B911">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:22:07 UTC</createdTime>
+<generatorID>DD1AFB74-13B6-CF99-765C-B5467FF45849</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<referedAttribute>3526DD00-3DD9-38A0-235E-25ADC42E72E6</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>6</dataTypePrecision>
+<ownDataTypeParameters>,6,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_certificado" id="9C5BA11F-E2A6-FD57-D724-1C1480AD23AC">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:22:25 UTC</createdTime>
+<generatorID>C2E70F77-C4B7-AEB7-69D5-4CAA3C7DCF90</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<referedAttribute>A3B8F550-C68A-E6F2-1286-9B0EFD8149F3</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="A2B10FA4-E2BF-4707-C296-727A8C5073B5" name="CERTIFICACION_EMPLEADO PK">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:23:36 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>9C5BA11F-E2A6-FD57-D724-1C1480AD23AC</attributeRef>
+<attributeRef>D05211D9-D96A-5ABE-4D46-242D5A11B911</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

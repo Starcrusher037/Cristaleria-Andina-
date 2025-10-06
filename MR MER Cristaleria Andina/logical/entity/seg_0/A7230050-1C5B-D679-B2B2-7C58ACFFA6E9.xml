@@ -1,0 +1,117 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Entity class="oracle.dbtools.crest.model.design.logical.Entity" directorySegmentName="seg_0" id="A7230050-1C5B-D679-B2B2-7C58ACFFA6E9" name="MAQUINARIA">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 22:18:19 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<adequatelyNormalized>NO</adequatelyNormalized>
+<expectedVolumes>0</expectedVolumes>
+<fwdEngineeringStrategyName>Single Table</fwdEngineeringStrategyName>
+<growthPercent>0</growthPercent>
+<growthType>Year</growthType>
+<maxVolumes>9999999</maxVolumes>
+<minVolumes>0</minVolumes>
+<normalForm>Third</normalForm>
+<attributes itemClass="oracle.dbtools.crest.model.design.logical.Attribute">
+<Attribute name="id_maquina" id="EDBE39EF-1279-7B74-D933-766F8FF04A77">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 22:30:59 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="nombre_maquina" id="3250672B-08B0-2A47-E859-F56412B04DFF">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 22:31:46 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>30</dataTypeSize>
+<ownDataTypeParameters>30,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="modelo" id="B0D42318-5EAA-BE9C-BE09-FD0342D307A9">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 22:33:25 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT024</logicalDatatype>
+<dataTypeSize>16</dataTypeSize>
+<ownDataTypeParameters>16,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="estado_activo" id="3E13BF6F-A36C-2BBD-32DF-27111D5195A2">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 22:32:16 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT025</logicalDatatype>
+<dataTypeSize>1</dataTypeSize>
+<ownDataTypeParameters>1,,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_planta" id="AB930D95-6F80-190B-F7F2-E95996881D39">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 23:53:26 UTC</createdTime>
+<generatorID>C1E6576C-81A8-020D-856C-0DACFC9C9ECF</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<referedAttribute>14AAD7C6-A94F-9698-CEF2-F95EDBE33792</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>4</dataTypePrecision>
+<ownDataTypeParameters>,4,</ownDataTypeParameters>
+</Attribute>
+<Attribute name="id_tipo_maquina" id="4347D3AA-E853-FB9C-9B89-F45CD386007E">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 18:34:17 UTC</createdTime>
+<generatorID>1CE1705B-F677-88EC-A96D-52400DBB1EC4</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<referedAttribute>01D56572-C1C8-3705-BD1F-1FE9C6959020</referedAttribute>
+<useDomainConstraints>false</useDomainConstraints>
+<use>1</use>
+<logicalDatatype>LOGDT019</logicalDatatype>
+<dataTypePrecision>2</dataTypePrecision>
+<ownDataTypeParameters>,2,</ownDataTypeParameters>
+</Attribute>
+</attributes>
+<identifiers itemClass="oracle.dbtools.crest.model.design.logical.CandidateKey">
+<identifier id="C2CA1068-AB94-D45F-772E-E1584E41F7A8" name="MAQUINARIA PK">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 22:31:44 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<shouldEngineer>false</shouldEngineer>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="false"/>
+</engineerTo>
+<pk>true</pk>
+<usedAttributes>
+<attributeRef>EDBE39EF-1279-7B74-D933-766F8FF04A77</attributeRef>
+<attributeRef>AB930D95-6F80-190B-F7F2-E95996881D39</attributeRef>
+</usedAttributes>
+</identifier>
+</identifiers>
+</Entity>

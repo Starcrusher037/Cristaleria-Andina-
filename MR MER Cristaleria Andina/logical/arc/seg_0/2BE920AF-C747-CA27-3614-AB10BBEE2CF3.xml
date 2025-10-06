@@ -1,0 +1,15 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Arc class="oracle.dbtools.crest.model.design.logical.Arc" directorySegmentName="seg_0" id="2BE920AF-C747-CA27-3614-AB10BBEE2CF3" name="Arc_2">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 18:24:47 UTC</createdTime>
+<ownerDesignName>MER CRISTALERIA</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<entity>841B694F-7E37-7698-625E-C441E2F7C563</entity>
+<relations>
+<relationID>6D3D5CE1-2D42-EE38-9AF6-F5A396B8D707</relationID>
+<relationID>CCB450CB-88D2-F96A-56F5-1F8DA9E1D6AC</relationID>
+<relationID>26F38C00-5062-2BBA-2811-7CC4A9D76FD9</relationID>
+</relations>
+</Arc>

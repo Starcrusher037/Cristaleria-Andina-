@@ -1,0 +1,14 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKArc class="oracle.dbtools.crest.model.design.relational.FKArc" directorySegmentName="seg_0" id="1D47D534-83B6-D065-76F8-9D9DA16C7125" name="FKArc_2">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 18:49:14 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<mandatory>false</mandatory>
+<reverseArc>true</reverseArc>
+<table>665D052F-238B-7CE1-12AC-A68B0D17AED7</table>
+<fkeys>
+<fkeyID>683CB909-DEE1-A177-85EE-BFFC95BBB54F</fkeyID>
+<fkeyID>8B7D1566-7720-DD93-3034-E762B0CF171E</fkeyID>
+<fkeyID>923A853F-2D9F-B239-BF33-37B1BB19C84B</fkeyID>
+</fkeys>
+</FKArc>

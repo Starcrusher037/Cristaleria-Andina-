@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="F5DE5874-795D-B55D-B944-F207589C5DAD" containerWithKeyObject="5ABEDCDF-0F86-A32F-D046-E572CD2347EB" localFKIndex="FF596923-F754-D2DD-374A-E465B1DCDAEC" name="FK_CERT_EMPLEADO_CERT">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 12:40:47 UTC</createdTime>
+<generatorID>C2E70F77-C4B7-AEB7-69D5-4CAA3C7DCF90</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<referredTableLongName>CERTIFICACION</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>928D02D8-D23D-A11E-2FA3-E581414894AC</referredTableID>
+<keyObject>50EC8306-DE1D-E485-159D-CD82FF7C442E</keyObject>
+<referredKeyID>50EC8306-DE1D-E485-159D-CD82FF7C442E</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_certificado</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

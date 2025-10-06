@@ -1,0 +1,17 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<FKIndexAssociation class="oracle.dbtools.crest.model.design.relational.FKIndexAssociation" directorySegmentName="seg_0" id="3C9BD8DD-EA58-709F-DB2B-1B6225A5271C" containerWithKeyObject="665D052F-238B-7CE1-12AC-A68B0D17AED7" localFKIndex="C9CF8C28-BB00-7E54-62C5-4E62CD71AEA3" name="FK_EMPLEADO_PLANTA">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-04 00:35:02 UTC</createdTime>
+<generatorID>EDD3A7F1-3EB2-5497-A281-DFCDC8977C11</generatorID>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<referredTableLongName>PLANTA</referredTableLongName>
+<deleteRule>NO ACTION</deleteRule>
+<referredTableID>C9472EEC-BFAE-7E73-C401-BAA258E48BEB</referredTableID>
+<keyObject>39E91FA9-490F-7A74-8B9D-D0288B63734F</keyObject>
+<referredKeyID>39E91FA9-490F-7A74-8B9D-D0288B63734F</referredKeyID>
+<mandatory>true</mandatory>
+<refColNames>id_planta</refColNames>
+<transferable>true</transferable>
+<rely>false</rely>
+<columnDependencyConstraintGenerateInDDL>true</columnDependencyConstraintGenerateInDDL>
+</FKIndexAssociation>

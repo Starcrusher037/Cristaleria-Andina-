@@ -1,0 +1,19 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<Relation class="oracle.dbtools.crest.model.design.logical.Relation" name="Relation_28" directorySegmentName="seg_0" id="1CE1705B-F677-88EC-A96D-52400DBB1EC4">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-05 18:34:01 UTC</createdTime>
+<ownerDesignName>MR MER Cristaleria Andina</ownerDesignName>
+<engineerTo>
+<item key="524F0026-D315-257C-CF62-2E0A4A16B532" value="true"/>
+</engineerTo>
+<sourcePk>E01CE724-EEEF-CD19-C794-82AE3B958A92</sourcePk>
+<identifying>false</identifying>
+<optionalSource>false</optionalSource>
+<optionalTarget>false</optionalTarget>
+<sourceCardinality>1</sourceCardinality>
+<sourceEntity>F7B9FFC6-B3C8-C9F3-E7A3-80A02C490F91</sourceEntity>
+<targetCardinalityString>*</targetCardinalityString>
+<targetEntity>A7230050-1C5B-D679-B2B2-7C58ACFFA6E9</targetEntity>
+<transferable>true</transferable>
+<deleteRule>NO ACTION</deleteRule>
+</Relation>

@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="MR MER Cristaleria Andina" id="6AEEAC7D-642E-6EEB-0D55-C0414AA18109" version="3.5">
+<createdBy>56966</createdBy>
+<createdTime>2025-10-03 21:06:46 UTC</createdTime>
+<ownerDesignName>modelo relacional</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>6AEEAC7D-642E-6EEB-0D55-C0414AA18109</designId>
+</OSDM_Design>
